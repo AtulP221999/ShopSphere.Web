@@ -29,3 +29,106 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+.about-page {
+  color: #172033;
+  padding: 2rem 0 3rem;
+}
+
+.about-hero {
+  background: linear-gradient(120deg, #172033 0%, #263b68 100%);
+  color: #fff;
+  box-shadow: 0 1rem 3rem rgba(23, 32, 51, .12);
+}
+
+.about-eyebrow {
+  color: #b7c8ff;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+
+.about-eyebrow-dark {
+  color: #526bb0;
+}
+
+.about-hero .lead {
+  color: #d7def0;
+  max-width: 34rem;
+}
+
+.about-hero-art {
+  align-self: stretch;
+  min-height: 20rem;
+  position: relative;
+  overflow: hidden;
+  background: #e6ecff;
+}
+
+.about-orbit {
+  border: 1px solid rgba(82, 107, 176, .35);
+  border-radius: 50%;
+  position: absolute;
+}
+
+.about-orbit-one { height: 22rem; right: -7rem; top: -1rem; width: 22rem; }
+.about-orbit-two { height: 14rem; right: 2rem; top: 4rem; width: 14rem; }
+
+.about-bag {
+  align-items: center;
+  background: #526bb0;
+  border-radius: 1.5rem;
+  box-shadow: .75rem 1rem 0 rgba(23, 32, 51, .12);
+  color: #fff;
+  display: flex;
+  font-size: 7rem;
+  font-weight: 700;
+  height: 11rem;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-8deg);
+  width: 10rem;
+}
+
+.about-bag::before {
+  border: .65rem solid #526bb0;
+  border-bottom: 0;
+  border-radius: 2rem 2rem 0 0;
+  content: "";
+  height: 3rem;
+  position: absolute;
+  top: -2.4rem;
+  width: 4.5rem;
+}
+
+.about-stats {
+  background: #f4f6fb;
+  border-radius: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 2rem;
+}
+
+.about-stat { padding: 1rem; }
+.about-stat strong { display: block; font-size: 2rem; }
+.about-stat span { color: #68728a; font-size: .9rem; }
+
+.about-value-card {
+  border: 1px solid #e6eaf2;
+  border-radius: 1rem;
+  padding: 1.75rem;
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.about-value-card:hover { box-shadow: 0 .75rem 2rem rgba(23, 32, 51, .08); transform: translateY(-.25rem); }
+.about-icon { color: #526bb0; font-size: 2rem; margin-bottom: 1rem; }
+.about-cta { background: #e6ecff; padding: 3rem 1rem; }
+.about-cta p { color: #526078; }
+
+@media (max-width: 767.98px) {
+  .about-page { padding-top: .5rem; }
+  .about-hero-art { min-height: 16rem; }
+  .about-stats { padding: 1rem; }
+}

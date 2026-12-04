@@ -2,11 +2,83 @@
     ViewData["Title"] = "About ShopSphere";
 }
 
-<div class="container mt-5">
-    <h1>About ShopSphere</h1>
+<main class="about-page">
+    <section class="about-hero rounded-4 overflow-hidden mb-5">
+        <div class="row align-items-center g-0">
+            <div class="col-lg-7 p-4 p-md-5">
+                <span class="about-eyebrow">WELCOME TO SHOPSPHERE</span>
+                <h1 class="display-4 fw-bold mt-3 mb-4">Shopping made simple, delightful, and yours.</h1>
+                <p class="lead mb-4">
+                    We bring the things you love into one thoughtful marketplace, making every discovery feel easy
+                    and every purchase feel right.
+                </p>
+                <a class="btn btn-light btn-lg px-4" asp-controller="Home" asp-action="Index">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="col-lg-5 about-hero-art" aria-hidden="true">
+                <div class="about-orbit about-orbit-one"></div>
+                <div class="about-orbit about-orbit-two"></div>
+                <div class="about-bag">S</div>
+            </div>
+        </div>
+    </section>
 
-    <p>
-        Welcome to ShopSphere.
-        Your online shopping destination.
-    </p>
+    <section class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6">
+            <span class="about-eyebrow about-eyebrow-dark">OUR STORY</span>
+            <h2 class="display-6 fw-bold mt-3 mb-4">A better way to find what fits your life.</h2>
+            <p class="text-secondary">
+                ShopSphere started with one simple idea: online shopping should feel less overwhelming and more
+                personal. We curate useful, beautiful products from brands we believe in, so you can spend less time
+                searching and more time enjoying what you find.
+            </p>
+            <p class="text-secondary mb-0">
+                From the first click to the moment your order arrives, we are here to make the experience feel
+                effortless.
+            </p>
+        </div>
+        <div class="col-lg-6">
+            <div class="about-stats">
+                <div class="about-stat"><strong>10k+</strong><span>Happy shoppers</span></div>
+                <div class="about-stat"><strong>500+</strong><span>Curated products</span></div>
+                <div class="about-stat"><strong>24/7</strong><span>Here for you</span></div>
+                <div class="about-stat"><strong>4.9/5</strong><span>Customer rating</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-5">
+        <div class="text-center mb-4">
+            <span class="about-eyebrow about-eyebrow-dark">WHAT WE BELIEVE</span>
+            <h2 class="display-6 fw-bold mt-3">The ShopSphere difference</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <article class="about-value-card h-100">
+                    <div class="about-icon">✦</div>
+                    <h3 class="h4">Thoughtfully curated</h3>
+                    <p class="text-secondary mb-0">Quality finds, carefully selected to bring more joy and less clutter to your day.</p>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="about-value-card h-100">
+                    <div class="about-icon">♡</div>
+                    <h3 class="h4">People first</h3>
+                    <p class="text-secondary mb-0">Real support from real people, with a shopping experience designed around you.</p>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="about-value-card h-100">
+                    <div class="about-icon">↗</div>
+                    <h3 class="h4">Always improving</h3>
+                    <p class="text-secondary mb-0">We listen, learn, and keep making ShopSphere a little better every day.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-cta rounded-4 text-center mb-4">
+        <h2 class="fw-bold">Ready to find your next favorite?</h2>
+        <p class="mb-4">Your next great discovery is only a click away.</p>
+        <a class="btn btn-dark px-4" asp-controller="Home" asp-action="Index">Start shopping</a>
+    </section>
 </div>

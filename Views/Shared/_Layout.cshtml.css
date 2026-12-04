@@ -1,28 +1,6 @@
 ﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand {
-  white-space: normal;
-  text-align: center;
-  word-break: break-all;
-}
-
-a {
-  color: #0077cc;
-}
-
-.btn-primary {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
-}
-
-.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
-}
-
 .border-top {
   border-top: 1px solid #e5e5e5;
 }
@@ -39,10 +17,116 @@ button.accept-policy {
   line-height: inherit;
 }
 
+.shopsphere-navbar {
+  background: #fff;
+  border-bottom: 1px solid #edf0f6;
+  padding: .9rem 0;
+}
+
+.shopsphere-brand,
+.footer-brand {
+  align-items: center;
+  color: #172033;
+  display: inline-flex;
+  font-size: 1.25rem;
+  font-weight: 700;
+  gap: .6rem;
+  text-decoration: none;
+}
+
+.shopsphere-brand > span:last-child span {
+  color: #526bb0;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #526bb0;
+  border-radius: .65rem;
+  color: #fff;
+  display: inline-flex;
+  font-size: 1rem;
+  height: 2rem;
+  justify-content: center;
+  width: 2rem;
+}
+
+.shopsphere-navbar .nav-link {
+  color: #68728a;
+  font-size: .95rem;
+  font-weight: 500;
+  padding: .6rem .8rem;
+}
+
+.shopsphere-navbar .nav-link:hover,
+.shopsphere-navbar .nav-link:focus {
+  color: #526bb0;
+}
+
+.shopsphere-nav-button {
+  background: #172033;
+  border-radius: .5rem;
+  color: #fff;
+  padding: .6rem 1rem;
+}
+
+.shopsphere-nav-button:hover,
+.shopsphere-nav-button:focus {
+  background: #526bb0;
+  color: #fff;
+}
+
+.layout-content {
+  min-height: calc(100vh - 13rem);
+}
+
+.shopsphere-footer {
+  background: #172033;
+  color: #aeb8ce;
+  padding: 2.5rem 0;
+}
+
+.footer-brand {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.footer-tagline {
+  font-size: .9rem;
+  margin-left: 2.6rem;
+  margin-top: .5rem;
+}
+
+.footer-links a {
+  color: #d7def0;
+  font-size: .9rem;
+  margin-left: 1.25rem;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.shopsphere-footer small {
+  color: #7f8ba6;
+}
+
+button.accept-policy {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+@media (max-width: 991.98px) {
+  .shopsphere-navbar .navbar-collapse {
+    padding-top: .75rem;
+  }
+
+  .shopsphere-nav-button {
+    display: inline-block;
+  }
+}
+
+/* Keep the footer below short pages without overlapping content. */
 .footer {
-  position: absolute;
-  bottom: 0;
   width: 100%;
-  white-space: nowrap;
-  line-height: 60px;
 }
